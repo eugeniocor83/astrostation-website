@@ -54,6 +54,25 @@
   to = "/about.html"
   status = 301
 
+# Rebrand (Nov 2026): the millwork page is now Astro Fabrication.
+# Old URLs 301 to the new page so inbound links and search equity carry over.
+[[redirects]]
+  from = "/services/millwork"
+  to = "/services/fabrication"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/millwork.html"
+  to = "/services/fabrication"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/img/millwork/dragon/*"
+  to = "/img/millwork/fabrication/:splat"
+  status = 301
+
 [[redirects]]
   from = "/services/:slug"
   to = "/services/:slug.html"

@@ -1049,7 +1049,7 @@ a.proj:hover::after{opacity:1;transform:translateY(0)}
   a.proj::after{opacity:.85;transform:none}
 }
 
-/* ── Dense curated gallery (Dragon Millwork) — no white gaps ── */
+/* ── Dense curated gallery (Astro Fabrication) — no white gaps ── */
 .dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--x2);margin-top:var(--x5)}
 .dgrid img{width:100%;height:100%;display:block;aspect-ratio:4/5;object-fit:cover;background:var(--paper-soft)}
 .dgrid .wide{grid-column:span 2}

@@ -85,7 +85,7 @@ function shell({ preheader, content, footerNote }) {
 
     <!-- Footer -->
     <tr><td style="background:#000000;padding:36px 48px;" align="center">
-      <div style="font-family:${FONT_MONO};font-size:10px;letter-spacing:3px;color:#FFFFFF;text-transform:uppercase;padding-bottom:14px;">ARCHITECTURE&nbsp;&middot;&nbsp;INTERIORS&nbsp;&middot;&nbsp;MILLWORK&nbsp;&middot;&nbsp;CONSTRUCTION</div>
+      <div style="font-family:${FONT_MONO};font-size:10px;letter-spacing:3px;color:#FFFFFF;text-transform:uppercase;padding-bottom:14px;">ARCHITECTURE&nbsp;&middot;&nbsp;INTERIORS&nbsp;&middot;&nbsp;FABRICATION&nbsp;&middot;&nbsp;CONSTRUCTION</div>
       <div style="font-family:${FONT_BODY};font-weight:300;font-size:12px;line-height:1.7;color:#BBBBBB;">
         Bespoke homes designed and delivered as one.<br>
         <a href="tel:+17869091565" style="color:#FFFFFF;text-decoration:none;">+1&nbsp;786&nbsp;909&nbsp;1565</a>

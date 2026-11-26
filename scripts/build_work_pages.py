@@ -31,7 +31,7 @@ def nav_block(active="", depth=0):
       <div class="nav__sub">
         <a href="{p}services/architecture.html"><span>01 — Architecture</span><span class="num">01</span></a>
         <a href="{p}services/interiors.html"><span>02 — Interior Design</span><span class="num">02</span></a>
-        <a href="{p}services/millwork.html"><span>03 — Millwork · Dragon</span><span class="num">03</span></a>
+        <a href="{p}services/fabrication.html"><span>03 — Astro Fabrication</span><span class="num">03</span></a>
         <a href="{p}services/built.html" class="is-built"><span>04 — Construction · Astro Cósmico</span><span class="num">04</span></a>
         <a href="{p}services/landscape.html"><span>05 — Landscape &amp; Pool</span><span class="num">05</span></a>
         <a href="{p}services/exterior.html"><span>06 — Exterior Re-facing</span><span class="num">06</span></a>
@@ -69,7 +69,7 @@ def footer_block(depth=0):
         <h6>Universe</h6>
         <a href="{p}services/architecture.html">Architecture</a>
         <a href="{p}services/interiors.html">Interiors</a>
-        <a href="{p}services/millwork.html">Millwork · Dragon</a>
+        <a href="{p}services/fabrication.html">Astro Fabrication</a>
         <a href="{p}services/built.html">Astro Cósmico</a>
         <a href="{p}services/landscape.html">Landscape</a>
         <a href="{p}services/exterior.html">Exterior</a>

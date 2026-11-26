@@ -35,7 +35,7 @@ Send all notes back in one email or one shared doc — don't ping individually.
 ### 3. Factual accuracy
 - **Leadership:** David Castrillón (Founder & Principal), Maria Bernal (Principal, Interiors), Eu Correa (Principal), José Martínez (Director of Construction)
 - **Studios:** Coconut Grove · Miami · Los Angeles
-- **Divisions:** Design Studio · Astro Cósmico (construction) · Dragon Division (millwork) · Interiors
+- **Divisions:** Design Studio · Astro Cósmico (construction) · Astro Fabrication (fabrication · millwork) · Interiors
 - **Contact:** correct emails (.com), correct phone, correct address
 
 ### 4. Work / portfolio

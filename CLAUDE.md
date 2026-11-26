@@ -27,7 +27,7 @@ python3 -m http.server 8000   # then visit http://localhost:8000
 - **Service lines (in order):**
   1. Architecture & Design
   2. Interior Design
-  3. Millwork — branded **Dragon Division** (in-house shop)
+  3. Millwork — branded **Astro Fabrication** (in-house fabrication division)
   4. Construction — branded **Astro Cósmico** (in-house GC, led by José Martínez)
   5. Landscape, Patio & Pool
   6. Exterior Re-facing
@@ -46,7 +46,7 @@ website/
 ├── services/
 │   ├── architecture.html
 │   ├── interiors.html
-│   ├── millwork.html        ← Dragon Division
+│   ├── fabrication.html     ← Astro Fabrication
 │   ├── built.html           ← Astro Cósmico (José Martínez lead)
 │   ├── landscape.html
 │   ├── exterior.html
